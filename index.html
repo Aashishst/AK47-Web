@@ -7,7 +7,73 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header></header>
-    <main></main>
+    <svg class="effects">
+        <defs>
+            <filter id="paragraph-grain" x = "-10%" y= "-30%" width="120%" height = "160%" color-interpolation-filters = "sRGB">
+                <feTurbulence type = "fractalNoise" baseFrequency = "0.25 0.999" numOctaves = "3" seed = "6220" result = "grain" />
+                <feDisplacementMap in="SourceGraphic" in2 = "grain" scale = "23" xChannelSelector = "R" yChannelSelector = "G" />
+            </filter>
+        </defs>
+    </svg>
+    <main id="root" class="page">
+        <section class="intro panel">
+            <svg class="outline"><rect class="outline-stroke" x = ".5" y = ".5" rx = "1" /></svg>
+            <header class="header">
+                <h1>AK47's Website</h1>
+                <nav>
+                    <a href="https://github.com/Aashishst">Github</a>
+                    <a href="#about">About</a>
+                </nav>
+            </header>
+            <div class="intro-body">
+                <div id="about" tabindex="-1">
+                    <div class="intro-line"><p>Hi! I am <span>AK47</span> or Aashish, if you like that name. I am a teen working in <span>Hack Club</span> where you make amazing projects in return for items/grants.</p></div>
+                    <div class="intro-line"><p>I am mostly a software type guy who just escaped his vibe-coding arc and wants to venture deeper into harware someday.</p></div>
+                    <div class="intro-line"><p>I have experience with Arduino, ESP 32, Sensors and other various stuff. In software I have learnt a few languages but wish to enquire about JavaScript, TypeScript, etc.</p></div>
+                </div>
+                <div class="projects">
+                    <article class="project project-green">
+                        <div class="stars" role="img"><img src="assets/star-1.svg" alt="" /></div>
+                        <a href="https://github.com/search?q=Pongfinity-A-ping-pong-game&amp;type=repositories" class="repo"><span><img src="assets/Github.svg" alt=""></span></a>
+                        <h2>Pongfinity</h2>
+                    </article>
+                    <article class="project project-blue">
+                        <div class="stars" role="img"><img src="assets/star-2.svg" alt=""><img src="assets/star-2.svg" alt=""></div>
+                        <a href="https://github.com/search?q=Rag-Model-Demo&amp;type=repositories" class="repo"><span><img src="assets/Github.svg" alt=""></span></a>
+                        <h2>My own AI Chatbot</h2>
+                    </article>
+                    <article class="project project-red">
+                        <div class="stars" role="img"><img src="assets/star-3.svg" alt=""><img src="assets/star-3.svg" alt=""><img src="assets/star-3.svg" alt=""></div>
+                        <a href="https://github.com/search?q=Aashishst.github.io&amp;type=repositories" class = "repo"><span><img src="assets/Github.svg" alt=""></span></a>
+                        <h2>Weather Report</h2>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills panel">
+            <svg class="outline"><rect class = "outline-stroke" x=".5" y=".5" rx="1"></rect></svg>
+            <div class="skills-body">
+                <h2 id="skills-title">My Skills</h2>
+                <div class="skills-art">
+                    <div class="tile" data-sync data-timing=".3898,.4695,.4936,.5978" style="--x:12.3345;--y:78.6345;--ix:26.6325;--iy:93.6325;--gradient:to left,#fdd2b3,#ef8d47"><i></i><img src="/assets/95974cd87fcd108a.svg" alt="HTML5" /></div>
+                    <div class="tile" data-timing=".5133,.593,.6165,.7207" style="--x:108.6145;--y:45.4845;--ix:121.675;--iy:57.675;--angle:-19deg;--gradient:to right,#dbd99f,#848123"><i></i><img src="/assets/5e0419c8f6719b6c.svg" alt="JavaScript" /></div>
+                    <div class="tile" data-timing=".1242,.2039,.2224,.3266" style="--x:204.8845;--y:12.3345;--ix:219.685;--iy:26.685;--angle:-19deg;--gradient:to left,#683c83,#b96be9"><i></i><img src="/assets/ab49510e6c44da07.svg" alt="CSS" /></div>
+                    <div class="tile" data-sync data-timing=".7851,.8648,.8815,.9857" style="--x:45.4845;--y:174.9145;--ix:57.6725;--iy:190.6725;--gradient:#808ee6,#474f80"><i></i><img src="/assets/ebd71fb2f8543477.svg" alt="Figma" /></div>
+                    <div class="tile" data-timing=".0068,.0865,.1025,.2067,.711,.7907,.8061,.9104" style="--x:141.7645;--y:141.7645;--ix:156.6925;--iy:160.0425;--iw:62.6;--ih:55.9;--gradient:#448d8f,#304b4c"><i></i><img src="/assets/547a52c11ee1b8a2.svg" alt="React" /></div>
+                    <div class="tile" data-timing=".2786,.3583,.3737,.478" style="--x:238.0445;--y:108.6145;--ix:249.6725;--iy:123.6725;--gradient:#323030,#989090"><i></i><img src="/assets/dec611b7f937deb3.svg" alt="Vercel" /></div>
+                    <div class="tile" data-sync data-timing=".1612,.2409,.265,.3692" style="--x:78.6345;--y:271.1945;--ix:97.6571;--iy:288.59495;--iw:53.3758;--ih:61.5001;--angle:-19deg;--gradient:#7c88bd,#394163"><i></i><img src="/assets/2e4115a768b9d624.svg" alt="Python" /></div>
+                    <div class="tile" data-sync data-timing=".606,.6857,.7061,.8103" style="--x:174.9145;--y:238.0445;--ix:189.6725;--iy:250.6725;--gradient:#3b9435,#122e10"><i></i><img src="/assets/b1a787bb3250f0b8.svg" alt="Supabase" /></div>
+                    <div class="tile" data-timing=".4207,.5004,.5177,.6219" style="--x:271.1945;--y:204.8845;--ix:285.9925;--iy:217.9925;--gradient:#5075d3,#293c6d"><i></i><img src="/assets/43ca397ede4e736c.svg" alt="TypeScript" /></div>
+                </div>
+                <button id = "motion-toggle" type="button" hidden></button>
+            </div>
+            <div class="challenge">
+                <img src="/assets/35da7a5937c437ba.svg" alt="" class="divider">
+                <h2>Speaking of Squares heres a cool model I made. If you like it pls follow me on Github.</h2>
+            </div>
+        </section>
+    </main>
+    <script type="module" src="main.js"></script>
 </body>
 </html>
